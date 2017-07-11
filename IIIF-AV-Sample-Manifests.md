@@ -1,4 +1,4 @@
-Here are some valid manifests that IU has put together:
+The following IIIF A/V manifest URLs were used to guide the parsing logic:
 
 #### Video:
 http://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom_manners_v2.json
