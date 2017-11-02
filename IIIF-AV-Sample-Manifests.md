@@ -3,8 +3,11 @@ The following IIIF A/V manifest URLs were used to guide the parsing logic in the
 
 #### Video:
 https://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom_manners_v5.json
+
 https://dlib.indiana.edu/iiif_av/sohio/sohio.json
+
 https://dlib.indiana.edu/iiif_av/parliamentary/parliamentary-procedure-in-action.json
+
 https://dlib.indiana.edu/iiif_av/volleyball/volleyball-for-boys.json
 
 #### Audio:
