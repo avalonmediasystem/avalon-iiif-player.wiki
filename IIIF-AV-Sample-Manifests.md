@@ -1,26 +1,26 @@
 
 The following IIIF A/V manifest URLs were used to guide the parsing logic in the application.
 
-#### Video:
+#### Video (curent):
 https://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom_manners_v5.json
 https://dlib.indiana.edu/iiif_av/parliamentary/parliamentary-procedure-in-action_v5.json
 https://dlib.indiana.edu/iiif_av/volleyball/volleyball-for-boys_v5.json
 https://dlib.indiana.edu/iiif_av/sohio/sohio_v5.json
 
-#### Audio:
+#### Audio (not current):
 https://dlib.indiana.edu/iiif_av/mahler-symphony-3/mahler-symphony-3.json
 https://dlib.indiana.edu/iiif_av/mahler-symphony-5/mahler-symphony-5.json
 https://dlib.indiana.edu/iiif_av/mahler-symphony-5/mahler-symphony-5-v2.json
 
-#### Mixed:
+#### Mixed (not current):
 https://dlib.indiana.edu/iiif_av/mixed-content/mixed-content.json
 https://dlib.indiana.edu/iiif_av/mixed-content/mixed-content-v2.json
 
-#### Complex:
+#### Complex (not current):
 https://github.com/IIIF/iiif-av/blob/master/source/api/av/examples/20.json
 ( And the motivation for the feature is discussed in this venerable issue: https://github.com/IIIF/iiif.io/issues/42 )
 
-#### With Thumbnails:
+#### With Thumbnails (not current):
 https://dlib.indiana.edu/iiif_av/lunchroom_manners/lunchroom_manners_v5.json
 
 #### Future:
